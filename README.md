@@ -55,8 +55,13 @@ Experienced **Full Stack Developer and Odoo Certified Professional** with strong
 | ------- |
 | [0001-two-sum](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Binary Search
+|  |
+| ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 <!---LeetCode Topics End-->
