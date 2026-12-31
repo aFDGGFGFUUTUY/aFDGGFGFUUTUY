@@ -41,6 +41,7 @@ Experienced **Full Stack Developer and Odoo Certified Professional** with strong
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0013-roman-to-integer) |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 ## Sliding Window
 |  |
 | ------- |
@@ -64,4 +65,16 @@ Experienced **Full Stack Developer and Odoo Certified Professional** with strong
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## Tree
+|  |
+| ------- |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/aFDGGFGFUUTUY/aFDGGFGFUUTUY/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 <!---LeetCode Topics End-->
